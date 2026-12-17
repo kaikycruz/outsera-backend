@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: full-stack-test-back
+  datasource:
+    url: jdbc:h2:mem:moviesdb
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+  h2:
+    console:
+      enabled: true
