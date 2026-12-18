@@ -25,7 +25,7 @@ API REST que lê lista de indicados e vencedotes da categoria de Pior Filme e re
 2. Rode o comando
    - .\mvnw spring-boot:run  (Windows)
 3. Ao ver a mensagem 'Started FullStackTestBackApplication' você poderá acessar a API em 'http://localhost:8080'
-Para parar a aplicação utilize Ctrl + C
+Para parar a aplicação utilize Ctrl + C -> Deseja finalizar o arquivo em lotes (S/N)? s
 
 
 ## Como rodar os testes
